@@ -108,3 +108,5 @@ cleaned_interface = interface.lstrip()
 print("output for the lstrip method:", cleaned_interface)  # Output: "GigabitEthernet0/0   "
 
 cisco.r1()
+# this is a just test commit for the github repo.
+cisco.r2()
