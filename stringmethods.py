@@ -106,3 +106,5 @@ print(result)  # Output: 6
 interface = "   GigabitEthernet0/0   "
 cleaned_interface = interface.lstrip()
 print("output for the lstrip method:", cleaned_interface)  # Output: "GigabitEthernet0/0   "
+
+cisco.r1()
